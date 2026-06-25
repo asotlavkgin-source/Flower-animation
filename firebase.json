@@ -1,0 +1,15 @@
+{
+  "hosting": {
+    "site": "ieltslab-e049d",
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      ".firebaserc",
+      ".git",
+      "README.md",
+      "SECURITY.md",
+      "LICENSE",
+      "scss"
+    ]
+  }
+}
